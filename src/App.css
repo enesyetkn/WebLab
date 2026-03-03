@@ -1,0 +1,44 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+
+.profileCard {
+  width: min(720px, 100%);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 24px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.profileHeader h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.profileHeader h2 {
+  margin: 6px 0 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.profileCard p {
+  margin: 16px 0 0;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.profileCard ul {
+  margin: 16px 0 0;
+  padding-left: 18px;
+}
+
+.profileCard li {
+  margin: 6px 0;
+  color: rgba(255, 255, 255, 0.88);
+}
