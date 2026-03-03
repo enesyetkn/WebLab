@@ -37,9 +37,9 @@ function App() {
           <div className="about-layout">
             <div>
               <figure>
-                {/* Not: profil görselini public klasörüne ekleyebilirsin */}
+                {/* Not: enes.jpg.jpeg dosyası public klasöründe olmalı */}
                 <img
-                  src="/profil.jpg"
+                  src="/enes.jpg.jpeg"
                   alt="Enes Yetkin'in vesikalık portre fotoğrafı"
                 />
                 <figcaption>Enes Yetkin</figcaption>
